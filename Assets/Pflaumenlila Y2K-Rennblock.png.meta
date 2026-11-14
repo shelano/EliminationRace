@@ -1,0 +1,899 @@
+fileFormatVersion: 2
+guid: b81c1b6131a314c289c87482e98eec06
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6869394058376747127
+    second: Pflaumenlila Y2K-Rennblock_0
+  - first:
+      213: -5357473408341608334
+    second: Pflaumenlila Y2K-Rennblock_1
+  - first:
+      213: -2240432727200985635
+    second: Pflaumenlila Y2K-Rennblock_2
+  - first:
+      213: -1889182632134791633
+    second: Pflaumenlila Y2K-Rennblock_3
+  - first:
+      213: -7067715408662286957
+    second: Pflaumenlila Y2K-Rennblock_4
+  - first:
+      213: 4203417618107466629
+    second: Pflaumenlila Y2K-Rennblock_5
+  - first:
+      213: -4231364576806795556
+    second: Pflaumenlila Y2K-Rennblock_6
+  - first:
+      213: 3035881373876997635
+    second: Pflaumenlila Y2K-Rennblock_7
+  - first:
+      213: 2632024724757752500
+    second: Pflaumenlila Y2K-Rennblock_8
+  - first:
+      213: -7279282343240881146
+    second: Pflaumenlila Y2K-Rennblock_9
+  - first:
+      213: -1252846823763241805
+    second: Pflaumenlila Y2K-Rennblock_10
+  - first:
+      213: -5426749803203768617
+    second: Pflaumenlila Y2K-Rennblock_11
+  - first:
+      213: -8772377176750520840
+    second: Pflaumenlila Y2K-Rennblock_12
+  - first:
+      213: -5936439355178123709
+    second: Pflaumenlila Y2K-Rennblock_13
+  - first:
+      213: -1097234493026164146
+    second: Pflaumenlila Y2K-Rennblock_14
+  - first:
+      213: 2105762294095200404
+    second: Pflaumenlila Y2K-Rennblock_15
+  - first:
+      213: -7756811116008284221
+    second: Pflaumenlila Y2K-Rennblock_16
+  - first:
+      213: 6136409490193885026
+    second: Pflaumenlila Y2K-Rennblock_17
+  - first:
+      213: -5532271005005334725
+    second: Pflaumenlila Y2K-Rennblock_18
+  - first:
+      213: -3026434844232663817
+    second: Pflaumenlila Y2K-Rennblock_19
+  - first:
+      213: -4336887241338282449
+    second: Pflaumenlila Y2K-Rennblock_20
+  - first:
+      213: 7167395814172142808
+    second: Pflaumenlila Y2K-Rennblock_21
+  - first:
+      213: -3164623126062648916
+    second: Pflaumenlila Y2K-Rennblock_22
+  - first:
+      213: 4894079942561841672
+    second: Pflaumenlila Y2K-Rennblock_23
+  - first:
+      213: -752396548961210279
+    second: Pflaumenlila Y2K-Rennblock_24
+  - first:
+      213: -6437633680493579895
+    second: Pflaumenlila Y2K-Rennblock_25
+  - first:
+      213: -7127107915331038239
+    second: Pflaumenlila Y2K-Rennblock_26
+  - first:
+      213: 9156216106457640983
+    second: Pflaumenlila Y2K-Rennblock_27
+  - first:
+      213: -7013432590899269620
+    second: Pflaumenlila Y2K-Rennblock_28
+  - first:
+      213: 671803706587753496
+    second: Pflaumenlila Y2K-Rennblock_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_0
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 89
+        width: 1796
+        height: 571
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77899bf108df45f50800000000000000
+      internalID: 6869394058376747127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 642
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278723af15e66a5b0800000000000000
+      internalID: -5357473408341608334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_2
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 645
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd86001e4268e0e0800000000000000
+      internalID: -2240432727200985635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_3
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 644
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ea4c7c76648c5e0800000000000000
+      internalID: -1889182632134791633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_4
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 630
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d212d384e6aed90800000000000000
+      internalID: -7067715408662286957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_5
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 268
+        width: 66
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5830ae19d0a855a30800000000000000
+      internalID: 4203417618107466629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_6
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 150
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6824c065c2745c0800000000000000
+      internalID: -4231364576806795556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_7
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ec926560e912a20800000000000000
+      internalID: 3035881373876997635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_8
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 98
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba2b37ca84d68420800000000000000
+      internalID: 2632024724757752500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_9
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 101
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60caa5fa64bcafa90800000000000000
+      internalID: -7279282343240881146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_10
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 98
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b49d9f937efc9ee0800000000000000
+      internalID: -1252846823763241805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_11
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de4e1f5ecf40b4b0800000000000000
+      internalID: -5426749803203768617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_12
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 98
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f58a009f61424680800000000000000
+      internalID: -8772377176750520840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_13
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 94
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e75fbebd78d9da0800000000000000
+      internalID: -5936439355178123709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_14
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 98
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42aedfba07d5c0f0800000000000000
+      internalID: -1097234493026164146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_15
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 98
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 490c4f056ab293d10800000000000000
+      internalID: 2105762294095200404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_16
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 99
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf568823654a5490800000000000000
+      internalID: -7756811116008284221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_17
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 97
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267a7535be7e82550800000000000000
+      internalID: 6136409490193885026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_18
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37b67905dc6933b0800000000000000
+      internalID: -5532271005005334725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_19
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fcb5ad3b81fff5d0800000000000000
+      internalID: -3026434844232663817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_20
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e9b15280840d3c0800000000000000
+      internalID: -4336887241338282449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_21
+      rect:
+        serializedVersion: 2
+        x: 1637
+        y: 95
+        width: 61
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc2a5cb484b77360800000000000000
+      internalID: 7167395814172142808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_22
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 98
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1bc03a8000514d0800000000000000
+      internalID: -3164623126062648916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_23
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 99
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80243ce17c34be340800000000000000
+      internalID: 4894079942561841672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_24
+      rect:
+        serializedVersion: 2
+        x: 1751
+        y: 95
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 950ffe83353fe85f0800000000000000
+      internalID: -752396548961210279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_25
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 103
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981f610964ee8a6a0800000000000000
+      internalID: -6437633680493579895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_26
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 99
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e391deac1d671d90800000000000000
+      internalID: -7127107915331038239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_27
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 101
+        width: 37
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7103e10890a611f70800000000000000
+      internalID: 9156216106457640983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_28
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 87
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c003d43a7384bae90800000000000000
+      internalID: -7013432590899269620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pflaumenlila Y2K-Rennblock_29
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c24f969e9b25900800000000000000
+      internalID: 671803706587753496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pflaumenlila Y2K-Rennblock_0: 6869394058376747127
+      Pflaumenlila Y2K-Rennblock_1: -5357473408341608334
+      Pflaumenlila Y2K-Rennblock_10: -1252846823763241805
+      Pflaumenlila Y2K-Rennblock_11: -5426749803203768617
+      Pflaumenlila Y2K-Rennblock_12: -8772377176750520840
+      Pflaumenlila Y2K-Rennblock_13: -5936439355178123709
+      Pflaumenlila Y2K-Rennblock_14: -1097234493026164146
+      Pflaumenlila Y2K-Rennblock_15: 2105762294095200404
+      Pflaumenlila Y2K-Rennblock_16: -7756811116008284221
+      Pflaumenlila Y2K-Rennblock_17: 6136409490193885026
+      Pflaumenlila Y2K-Rennblock_18: -5532271005005334725
+      Pflaumenlila Y2K-Rennblock_19: -3026434844232663817
+      Pflaumenlila Y2K-Rennblock_2: -2240432727200985635
+      Pflaumenlila Y2K-Rennblock_20: -4336887241338282449
+      Pflaumenlila Y2K-Rennblock_21: 7167395814172142808
+      Pflaumenlila Y2K-Rennblock_22: -3164623126062648916
+      Pflaumenlila Y2K-Rennblock_23: 4894079942561841672
+      Pflaumenlila Y2K-Rennblock_24: -752396548961210279
+      Pflaumenlila Y2K-Rennblock_25: -6437633680493579895
+      Pflaumenlila Y2K-Rennblock_26: -7127107915331038239
+      Pflaumenlila Y2K-Rennblock_27: 9156216106457640983
+      Pflaumenlila Y2K-Rennblock_28: -7013432590899269620
+      Pflaumenlila Y2K-Rennblock_29: 671803706587753496
+      Pflaumenlila Y2K-Rennblock_3: -1889182632134791633
+      Pflaumenlila Y2K-Rennblock_4: -7067715408662286957
+      Pflaumenlila Y2K-Rennblock_5: 4203417618107466629
+      Pflaumenlila Y2K-Rennblock_6: -4231364576806795556
+      Pflaumenlila Y2K-Rennblock_7: 3035881373876997635
+      Pflaumenlila Y2K-Rennblock_8: 2632024724757752500
+      Pflaumenlila Y2K-Rennblock_9: -7279282343240881146
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,10 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/EliminationRace_Windows/
+/EliminationRace_Windows.zip
+.DS_Store
