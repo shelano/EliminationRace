@@ -1,5 +1,7 @@
 # Elimination Race
 
+![Gameplay](./Gameplay.gif)
+
 Two players compete against each other on the same keyboard while automatically running through a course.
 Players must avoid obstacles, collect items and reach the finish line before their opponent.
 The game becomes more challenging as the speed increases.
