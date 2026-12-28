@@ -23,6 +23,11 @@ The game becomes more challenging as the speed increases.
 
 ## How to play:
 
+Write your names on the main menu and start the game
+
+![Main Menu](./MainMenuER.png)
+
+
 | Player | Jump | Activate Booster |
 |--------|------|------------------|
 | Player 1 | W | D |
@@ -37,6 +42,7 @@ Press ESC to pause the game
 - Git and GitHub
 
 
+![Title](./EliminationRaceTitle.png)
 
 
 
